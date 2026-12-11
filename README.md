@@ -58,7 +58,6 @@ The application provides a modern public website for gym visitors along with a s
 
 ### Security
 
-- Helmet
 - CSRF Protection
 - Express Session
 - MongoDB Session Store
